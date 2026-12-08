@@ -1,0 +1,45 @@
+{
+  "name": "anti-ide",
+  "version": "1.3.0",
+  "private": false,
+  "type": "module",
+  "description": "Anti-IDE: A lightweight Cursor-style IDE inside Antigravity's side pane (CodeMirror 6, multi-file tabs, Ctrl+P, Git Diff review, embedded terminal, and live dev-server / WeChat DevTools monitor).",
+  "license": "MIT",
+  "author": "2426834555-ui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2426834555-ui/Anti-IDE.git"
+  },
+  "homepage": "https://github.com/2426834555-ui/Anti-IDE#readme",
+  "keywords": [
+    "antigravity",
+    "mcp-app",
+    "ide",
+    "cursor",
+    "codemirror",
+    "devproc",
+    "wechat-devtools"
+  ],
+  "scripts": {
+    "build": "node ui/build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-html": "^6.4.11",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/lang-markdown": "^6.5.0",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/lang-vue": "^0.1.3",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/theme-one-dark": "^6.1.3",
+    "@codemirror/view": "^6.38.1",
+    "codemirror": "^6.0.2",
+    "esbuild": "^0.25.0"
+  }
+}

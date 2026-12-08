@@ -1,0 +1,12 @@
+{
+  "name": "fde-workbench",
+  "displayName": "Anti-IDE",
+  "version": "1.3.0",
+  "description": "Anti-IDE：在 Antigravity 侧边栏嵌套一个轻量级 Cursor IDE —— 内置 CodeMirror 6 代码编辑器、多标签页、Ctrl+P 快开、文件树右键增删改、Git Diff 审查、内置终端与开发进程监控（支持 uni-app / 微信开发者工具联动）。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Anti-IDE 查看当前项目代码和运行中的开发服务",
+    "检查当前运行中的开发进程端口，并在微信开发者工具中打开产物目录",
+    "在 Anti-IDE 里查看当前 Git 变更并定位最近修改的文件"
+  ]
+}

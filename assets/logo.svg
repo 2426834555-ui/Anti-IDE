@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128" height="128" viewBox="0 0 128 128"
+     role="img" aria-label="Anti-IDE">
+  <defs>
+    <radialGradient id="anti-plate" cx="48%" cy="24%" r="82%">
+      <stop offset="0" stop-color="#253C4D"/>
+      <stop offset=".58" stop-color="#101D2A"/>
+      <stop offset="1" stop-color="#070D16"/>
+    </radialGradient>
+
+    <linearGradient id="anti-rim" x1="0%" y1="0%" x2="78%" y2="100%">
+      <stop offset="0" stop-color="#B2C8D3"/>
+      <stop offset=".46" stop-color="#536D7E"/>
+      <stop offset="1" stop-color="#7F9DAC"/>
+    </linearGradient>
+
+    <linearGradient id="anti-chrome"
+                    x1="0" y1="34" x2="0" y2="82"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3FBFF"/>
+      <stop offset=".25" stop-color="#BFDAE7"/>
+      <stop offset=".47" stop-color="#7897AB"/>
+      <stop offset=".51" stop-color="#3F5E76"/>
+      <stop offset=".60" stop-color="#E0F4FB"/>
+      <stop offset=".80" stop-color="#91B2C4"/>
+      <stop offset="1" stop-color="#56768C"/>
+    </linearGradient>
+
+    <linearGradient id="anti-orbit-light"
+                    x1="16" y1="72" x2="112" y2="72"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D819D"/>
+      <stop offset=".35" stop-color="#59CBEE"/>
+      <stop offset=".75" stop-color="#70F0FF"/>
+      <stop offset="1" stop-color="#D4FCFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="5" y="5" width="118" height="118" rx="29"
+        fill="url(#anti-plate)" stroke="#080E17" stroke-width="2"/>
+  <rect x="6.5" y="6.5" width="115" height="115" rx="27.5"
+        fill="none" stroke="url(#anti-rim)" stroke-width="1.2"/>
+
+  <g id="anti-orbit-back" transform="rotate(-22 64 72)" fill="none">
+    <path d="M16 72 A48 17 0 0 1 112 72"
+          stroke="#29556B" stroke-width="2.4"/>
+    <path d="M16 72 A48 17 0 0 1 112 72"
+          stroke="url(#anti-orbit-light)" stroke-width="1.1" opacity=".7"/>
+  </g>
+
+  <g id="anti-code-mark">
+    <path d="M47 39 25 56 47 75 53 68 38 56 53 46Z
+             M81 39 103 56 81 75 75 68 90 56 75 46Z
+             M68 34H77L60 82H51Z"
+          transform="translate(0 2)"
+          fill="#060E18" stroke="#060E18"
+          stroke-width="3" stroke-linejoin="round"/>
+    <path d="M47 39 25 56 47 75 53 68 38 56 53 46Z
+             M81 39 103 56 81 75 75 68 90 56 75 46Z
+             M68 34H77L60 82H51Z"
+          fill="url(#anti-chrome)" stroke="#79CEE4"
+          stroke-width="1.05" stroke-linejoin="round"/>
+  </g>
+
+  <g id="anti-orbit-front" transform="rotate(-22 64 72)" fill="none">
+    <path d="M112 72 A48 17 0 0 1 16 72"
+          stroke="#40D6FF" stroke-width="6.5" opacity=".12"/>
+    <path d="M112 72 A48 17 0 0 1 16 72"
+          stroke="url(#anti-orbit-light)" stroke-width="2"
+          stroke-linecap="round"/>
+    <circle cx="112" cy="72" r="5" fill="#55E2FF" opacity=".16"/>
+    <circle cx="112" cy="72" r="2.3" fill="#D4FCFF"/>
+  </g>
+</svg>
